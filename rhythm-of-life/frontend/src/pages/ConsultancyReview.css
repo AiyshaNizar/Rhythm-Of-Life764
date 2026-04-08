@@ -1,0 +1,12 @@
+.review-page { max-width: 600px; }
+.review-form { }
+.star-row { display: flex; gap: 8px; margin-top: 4px; }
+.star-btn { background: none; border: none; font-size: 36px; color: #d1d5db; cursor: pointer; transition: color 0.1s; }
+.star-btn.active { color: #f59e0b; }
+.check-group { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+.check-label { display: flex; align-items: center; gap: 10px; font-size: 14px; cursor: pointer; }
+.check-label input { width: 16px; height: 16px; cursor: pointer; }
+.review-success { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 40px; text-align: center; }
+.review-success h2 { font-size: 22px; font-weight: 700; }
+.review-success p { color: var(--text-muted); }
+.auth-error { background: #fee2e2; color: #991b1b; padding: 10px 14px; border-radius: 8px; font-size: 13px; margin-bottom: 16px; }
